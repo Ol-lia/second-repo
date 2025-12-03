@@ -6,4 +6,4 @@ commands.
 Basic commands you can try: - git init - git status - git add Test.txt -
 git commit -m “Add test file”
 
-Я вивчаю GIT
+Я вивчила GIT!
